@@ -1,0 +1,24 @@
+::before
+::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: #9d89897d;
+  font-family: Ubuntu, sans-serif;
+}
+
+.nav-bar{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    gap: 10px;
+}
+
+

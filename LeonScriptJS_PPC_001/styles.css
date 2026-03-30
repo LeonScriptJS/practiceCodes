@@ -1,0 +1,95 @@
+/* =========================================================
+   1. CSS RESET
+   Remove browser default spacing and normalize sizing
+   ========================================================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box; /* Width & height include padding and border */
+  margin: 0; /* Remove default margins */
+  padding: 0; /* Remove default padding */
+}
+html,
+body {
+  height: 100%;
+}
+
+body {
+  color: #ffffff;
+  background-color: #1e1e1e;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-ctn {
+  width: 90%;
+  max-width: 350px;
+  padding: 24px;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 215, 0, 0.2);
+  background-color: #0a0a0a;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+   margin-bottom: 5px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.pri-text {
+  color: #ffd700;
+  font-size: clamp(24px, 5vw, 36px);
+  font-weight: 700;
+  font-family: "Montserrat", sans-serif;
+  font-style: normal;
+  padding: 5px;
+  
+}
+
+.profile-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid #ffd700;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.sec-text {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  padding: 5px;
+  text-align: center;
+  color: #cccccc;
+  line-height: 1.5;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  color: #0a0a0a;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  background-color: #ffd700;
+  padding: 10px;
+  width: 200px;
+  border-radius: 10px;
+  font-size: 20px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #e6be8a;
+  transform: translateY(-2px);
+}

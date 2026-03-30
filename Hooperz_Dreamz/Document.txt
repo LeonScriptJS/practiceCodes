@@ -1,0 +1,22 @@
+Homepage ========
+
+nav-bar
+logo
+
+
+Home
+Products
+About Us
+Contacts Us
+
+main
+
+main-text
+intro-text
+button
+
+image-slide
+
+
+
+
